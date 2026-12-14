@@ -1,0 +1,10 @@
+{
+  "name": "omnifood-never-cook-again",
+  "version": "1.0.0",
+  "description": "Omnifood static website served locally",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
